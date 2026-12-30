@@ -3,6 +3,8 @@
 Turn one saved listing from exam.naer.edu.tw into JSON or collect a bounded
 range of listing pages. The program records PDF links without opening them.
 
+[Examples](examples) · [Dependencies](requirements.txt)
+
 ## 先試一頁 · Offline preview
 
 Use Python 3.9+ in a virtual environment. The last command works offline and
